@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.orders-page{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+}
+
+.orders-page h1{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+.empty-order{
+    text-align:center;
+    margin-top:100px;
+}
+
+.order-card{
+    background:#fff;
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:30px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.order-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    flex-wrap:wrap;
+}
+
+.order-date{
+    color:#666;
+    margin-bottom:8px;
+}
+
+.order-total{
+    font-size:25px;
+}
+
+.order-status{
+    background:#d4f7d4;
+    color:#188038;
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+.order-item{
+    display:flex;
+    gap:20px;
+    align-items:center;
+    border-top:1px solid #eee;
+    padding:20px 0;
+}
+
+.order-item img{
+    width:140px;
+    height:140px;
+    object-fit:contain;
+    background:#f7f7f7;
+    border-radius:10px;
+}
+
+.item-details{
+    flex:1;
+}
+
+.item-details h4{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.item-details p{
+    margin:8px 0;
+    color:#555;
+}
+
+.order-buttons{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    margin-top:20px;
+}
+
+.buy-btn{
+    background:#000;
+    color:#fff;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.buy-btn:hover{
+    background:#333;
+}
+
+.delete-btn{
+    background:#d71920;
+    color:#fff;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.delete-btn:hover{
+    background:#b31319;
+}
+
+@media(max-width:768px){
+
+.order-top{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+}
+
+.order-item{
+    flex-direction:column;
+    text-align:center;
+}
+
+.order-item img{
+    width:180px;
+    height:180px;
+}
+
+.order-buttons{
+    flex-direction:column;
+}
+
+.buy-btn,
+.delete-btn{
+    width:100%;
+}
+
+}

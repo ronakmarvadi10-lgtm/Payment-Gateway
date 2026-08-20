@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.profile-page{
+    min-height:85vh;
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.profile-card{
+    width:450px;
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+/* HEADER */
+
+.profile-header{
+    background:#000;
+    color:#fff;
+    padding:40px;
+    text-align:center;
+}
+
+.profile-img{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    background:#fff;
+    color:#000;
+    font-size:42px;
+    font-weight:bold;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+.profile-header h2{
+    font-size:30px;
+}
+
+.welcome{
+    color:#ccc;
+    margin-top:8px;
+}
+
+/* BODY */
+
+.profile-info{
+    padding:30px;
+}
+
+.info-box{
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:18px;
+}
+
+.info-box span{
+    font-size:14px;
+    color:#777;
+}
+
+.info-box h4{
+    margin-top:8px;
+    font-size:18px;
+    color:#222;
+}
+
+/* BUTTONS */
+
+.profile-btns{
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    padding:0 30px 30px;
+}
+
+.order-btn{
+    flex:1;
+    padding:14px;
+    background:#000;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.logout-btn{
+    width:120px;   /* Chhota button */
+    padding:14px;
+    background:#160c0d;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+/* MOBILE */
+
+@media(max-width:600px){
+
+.profile-card{
+    width:100%;
+}
+
+.profile-btns{
+    flex-direction:column;
+}
+
+.profile-header h2{
+    font-size:24px;
+}
+
+}

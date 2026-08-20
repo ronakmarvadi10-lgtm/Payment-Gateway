@@ -1,0 +1,37 @@
+.success-page{
+    width:100%;
+    min-height:70vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.success-page h1{
+    font-size:80px;
+    color:green;
+}
+
+.success-page h2{
+    margin:20px 0;
+}
+
+.success-page p{
+    font-size:18px;
+    color:#666;
+}
+
+.success-page button{
+    margin-top:30px;
+    padding:15px 35px;
+    background:black;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:17px;
+    border-radius:5px;
+}
+
+.success-page button:hover{
+    background:#333;
+}
